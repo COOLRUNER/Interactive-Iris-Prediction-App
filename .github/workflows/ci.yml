@@ -26,7 +26,7 @@ jobs:
         run: python -m pytest
 
       - name: Build the Docker image
-        run: docker build -t ghcr.io/coolrunner/iris-streamlit:latest .
+        run: docker build -t ghcr.io/coolruner/iris-streamlit:latest .
 
       - name: Log in to GHCR
         run: echo "${{ secrets.GITHUB_TOKEN }}" | docker login ghcr.io -u "${{ github.actor }}" --password-stdin
