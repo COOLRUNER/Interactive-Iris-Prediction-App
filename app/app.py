@@ -2,7 +2,7 @@ import streamlit as st
 
 from predict import predict
 
-st.title("Iris Species Predictor")
+st.title("Iris Species Predict")
 st.write("Enter the measurements of an iris flower in centimeters, then click Predict.")
 
 sepal_length = st.number_input("Sepal length (cm)", min_value=0.1, max_value=10.0, value=5.1, step=0.1)
