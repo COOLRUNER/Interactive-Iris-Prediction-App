@@ -1,0 +1,9 @@
+{
+  "best_model": "SVM",
+  "metrics": {
+    "accuracy": 1.0,
+    "f1_macro": 1.0
+  },
+  "mlflow_run_id": "5c5609ca79e04e628231ff787dab3ce1",
+  "version": "v1.0.0"
+}

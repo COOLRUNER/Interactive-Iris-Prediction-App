@@ -221,3 +221,8 @@ __marimo__/
 
 # JetBrains
 .idea/
+
+# MLflow local data
+mlflow.db
+mlartifacts/
+mlruns/

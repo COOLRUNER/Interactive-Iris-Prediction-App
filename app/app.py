@@ -1,3 +1,6 @@
+import json
+from pathlib import Path
+
 import streamlit as st
 
 from predict import predict
@@ -14,3 +17,12 @@ if st.button("Predict"):
     features = [sepal_length, sepal_width, petal_length, petal_width]
     species = predict(features)
     st.success(f"Predicted species: {species}")
+
+meta = json.loads((Path(__file__).resolve().parent / "model_meta.json").read_text())
+
+st.divider()
+st.write(f"Version: {meta['version']}")
+st.write(f"Best model: {meta['best_model']}")
+st.write(f"MLflow run: {meta['mlflow_run_id']}")
+st.write(f"Accuracy: {meta['metrics']['accuracy']:.3f}")
+st.markdown("[Open MLflow UI](http://localhost:5000)")
